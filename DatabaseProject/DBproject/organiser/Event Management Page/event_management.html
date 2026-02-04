@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management Dashboard</title>
+    <link rel="stylesheet" href="event_management.css">
+</head>
+<body>
+    <header>
+        <h1>Event Management Dashboard</h1>
+    </header>
+    <nav>
+        <a href="#event-management">Event Management</a>
+        <a href="#category-session-management">Category & Session</a>
+        <a href="#speaker-management">Speaker Management</a>
+        <a href="#staff-management">Staff Management</a>
+        <a href="#venue-management">Venue Management</a>
+    </nav>
+    <main>
+        <section id="event-management">
+            <h2>Event Management</h2>
+            <form>
+                <label for="event_name">Event Name:</label>
+                <input type="text" id="event_name" placeholder="Event Name" name="event_name" required>
+                
+                <label for="start_time">Start Time:</label>
+                <input type="time" id="start_time" name="start_time" required>
+                
+                <label for="end_time">End Time:</label>
+                <input type="time" id="end_time" name="end_time" required>
+                
+                <label for="event_date">Event Date:</label>
+                <input type="date" id="event_date" name="event_date" required>
+            </form>                      
+        </section>
+        <section id="category-session-management">
+            <h2>Category & Session Management</h2>
+            <h3>Manage Categories</h3>
+            <form>
+                <input type="text" placeholder="Category Name" required>
+                <button type="submit" class="btn">Add Category</button>
+            </form>
+            <ul>
+                <li>
+                    <span>Music</span>
+                    <button class="btn delete-btn">Delete</button>
+                </li>
+                <li>
+                    <span>Technology</span>
+                    <button class="btn delete-btn">Delete</button>
+                </li>
+            </ul>
+            <h3>Manage Sessions</h3>
+            <form>
+                <input type="text" placeholder="Session Name" required>
+                <input type="time" required>
+                <button type="submit" class="btn">Add Session</button>
+            </form>
+            <ul>
+                <li>
+                    <span>Workshop 1 - 10:00 AM</span>
+                    <button class="btn delete-btn">Delete</button>
+                </li>
+                <li>
+                    <span>Keynote - 12:00 PM</span>
+                    <button class="btn delete-btn">Delete</button>
+                </li>
+            </ul>
+        </section>
+        <section id="speaker-management">
+            <h2>Speaker Management</h2>
+            <form>
+                <input type="text" placeholder="Speaker Name" required>
+                <input type="text" placeholder="Session Name" required>
+                <button type="submit" class="btn">Assign Speaker</button>
+            </form>
+            <ul>
+                <li>
+                    <span>John Doe - Event Name</span>
+                    <button class="btn remove-btn">Remove</button>
+                </li>
+            </ul>
+        </section>
+        <section id="staff-management">
+            <h2>Staff Management</h2>
+            <form>
+                <input type="text" placeholder="Staff Name" required>
+                <input type="text" placeholder="Event Name" required>
+                <button type="submit" class="btn">Assign Staff</button>
+            </form>
+            <ul>
+                <li>
+                    <span>John Doe - Event Name</span>
+                    <button class="btn remove-btn">Remove</button>
+                </li>
+            </ul>
+        </section>
+        <section id="venue-management">
+            <h2>Venue Management</h2>
+            <form>
+                <input type="text" placeholder="Venue Name" required>
+                <input type="text" placeholder="Location" required>
+                <input type="number" placeholder="Capacity" required>
+            </form>         
+        </section>
+        <button class="create-event-btn">Create Event</button>
+    </main>
+</body>
+</html>

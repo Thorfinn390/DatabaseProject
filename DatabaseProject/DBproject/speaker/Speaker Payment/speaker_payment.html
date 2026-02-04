@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speaker Payment System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="payment-header">
+            <h1>Speaker Payment Details</h1>
+            <p>View your session details, payment status, and request payments.</p>
+        </header>
+
+        <!-- Sessions Section -->
+        <section class="sessions-section">
+            <h2>Your Sessions</h2>
+            <p>Select a session to view details and request payment:</p>
+            <ul class="session-list">
+                <li class="session-item">
+                    <form action="" method="">
+                        <strong>Session Name:</strong> AI in Modern Technology<br>
+                        <strong>Session Date:</strong> 2024-04-10<br>
+                        <strong>Compensation:</strong> $2,000<br>
+                        <p><strong>Payment Status:</strong> Pending</p>
+                        <p><strong>Payment Method:</strong> Bank Transfer</p>
+                        <input type="hidden" name="session_id" value="1">
+                        <button type="submit" class="btn request-payment-btn">Request Payment</button>
+                    </form>
+                </li>
+                <li class="session-item">
+                    <form action="" method="">
+                        <strong>Session Name:</strong> Blockchain Innovations<br>
+                        <strong>Session Date:</strong> 2024-04-12<br>
+                        <strong>Compensation:</strong> $1,500<br>
+                        <p><strong>Payment Status:</strong> Pending</p>
+                        <p><strong>Payment Method:</strong> Bank Transfer</p>
+                        <input type="hidden" name="session_id" value="2">
+                        <button type="submit" class="btn request-payment-btn">Request Payment</button>
+                    </form>
+                </li>
+                <li class="session-item">
+                    <form action="" method="">
+                        <strong>Session Name:</strong> Future of AI<br>
+                        <strong>Session Date:</strong> 2024-04-15<br>
+                        <strong>Compensation:</strong> $1,500<br>
+                        <p><strong>Payment Status:</strong> Pending</p>
+                        <p><strong>Payment Method:</strong> Bank Transfer</p>
+                        <input type="hidden" name="session_id" value="3">
+                        <button type="submit" class="btn request-payment-btn">Request Payment</button>
+                    </form>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Payment Status Section -->
+        <section class="payment-status-section">
+            <h2>Payment Status</h2>
+            <div class="payment-info">
+                <p><strong>Total Compensation Requested:</strong> $0.00</p>
+                <p><strong>Payment Status:</strong> Pending</p>
+            </div>
+        </section>
+
+        <!-- Payment History Section -->
+        <section class="payment-history">
+            <h2>Payment History</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Event</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2024-04-10</td>
+                        <td>Tech Conference 2024</td>
+                        <td>$2,000.00</td>
+                        <td>Paid</td>
+                    </tr>
+                    <tr>
+                        <td>2023-11-15</td>
+                        <td>Developer Summit 2023</td>
+                        <td>$1,500.00</td>
+                        <td>Paid</td>
+                    </tr>
+                    <tr>
+                        <td>2023-06-20</td>
+                        <td>AI Innovation Summit</td>
+                        <td>$1,500.00</td>
+                        <td>Paid</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Expense Reimbursement Section -->
+        <section class="expense-reimbursement">
+            <h2>Reimbursed Expenses</h2>
+            <div class="expense-info">
+                <p><strong>Total Expenses Reimbursed:</strong> $500.00</p>
+                <button class="btn">Submit New Expense</button>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Expense Type</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2024-04-10</td>
+                        <td>Travel</td>
+                        <td>$200.00</td>
+                        <td>Reimbursed</td>
+                    </tr>
+                    <tr>
+                        <td>2023-11-15</td>
+                        <td>Accommodation</td>
+                        <td>$300.00</td>
+                        <td>Reimbursed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+</html>

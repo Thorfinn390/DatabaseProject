@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Events</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Browse Upcoming Events</h1>
+            <p>Explore and register for upcoming events and sessions that match your interests.</p>
+        </header>
+
+        <section class="filters">
+            <label for="event-category">Category:</label>
+            <select id="event-category">
+                <option value="all">All Categories</option>
+                <option value="tech">Technology</option>
+                <option value="health">Health</option>
+                <option value="business">Business</option>
+                <option value="education">Education</option>
+            </select>
+
+            <label for="event-date">Date:</label>
+            <input type="date" id="event-date">
+
+            <button class="btn">Filter Events</button>
+        </section>
+
+        <section class="events">
+            <!-- Event 1 -->
+            <div class="event-card">
+                <div class="event-header">
+                    <h2 class="event-title">Tech Conference 2024</h2>
+                    <p class="event-date">May 15, 2024</p>
+                </div>
+                <p><strong>Location:</strong> Convention Center, Main Hall</p>
+                <p><strong>Sessions:</strong> AI for the Future, Web Development Trends</p>
+                <div class="event-actions">
+                    <button class="btn">View Details</button>
+                    <button class="btn register-btn" onclick="window.location.href='../ticket-selection/tickets.html'">Register</button>
+                    <button class="btn invite-btn">Invite a Friend</button>
+                </div>
+            </div>
+
+            <!-- Event 2 -->
+            <div class="event-card">
+                <div class="event-header">
+                    <h2 class="event-title">Developer Summit 2024</h2>
+                    <p class="event-date">June 5, 2024</p>
+                </div>
+                <p><strong>Location:</strong> Tech Park, Conference Room A</p>
+                <p><strong>Sessions:</strong> Building Scalable Apps, Cloud Computing</p>
+                <div class="event-actions">
+                    <button class="btn">View Details</button>
+                    <button class="btn register-btn" onclick="window.location.href='../ticket-selection/tickets.html'">Register</button>
+                    <button class="btn invite-btn">Invite a Friend</button>
+                </div>
+            </div>
+
+            <!-- Event 3 -->
+            <div class="event-card">
+                <div class="event-header">
+                    <h2 class="event-title">AI Innovation Summit</h2>
+                    <p class="event-date">July 10, 2024</p>
+                </div>
+                <p><strong>Location:</strong> Downtown Conference Center</p>
+                <p><strong>Sessions:</strong> AI Ethics, Machine Learning Applications</p>
+                <div class="event-actions">
+                    <button class="btn">View Details</button>
+                    <button class="btn register-btn" onclick="window.location.href='ticket-selection.html'">Register</button>
+                    <button class="btn invite-btn">Invite a Friend</button>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

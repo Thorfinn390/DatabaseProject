@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speaker Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="profile-header">
+            <div class="profile-img">
+                <img src="speaker.jpg" alt="Speaker Photo" class="img-circle">
+            </div>
+            <div class="profile-info">
+                <h1>John Doe</h1>
+                <p class="role">Speaker</p>
+                <p class="contact">Email: john.doe@example.com</p>
+                <p class="contact">Phone: (555) 123-4567</p>
+            </div>
+        </header>
+
+        <!-- Profile Sections -->
+        <section class="tabs">
+            <button class="tab-button active" onclick="showTab('upcoming')">Upcoming Sessions</button>
+            <button class="tab-button" onclick="showTab('past')">Past Sessions</button>
+        </section>
+
+        <div class="tab-content">
+            <!-- Upcoming Sessions Tab -->
+            <div id="upcoming" class="tab-pane active">
+                <h2>Upcoming Sessions</h2>
+                <ul>
+                    <li>
+                        <p><strong>Event Name:</strong> Tech Conference 2024</p>
+                        <p><strong>Session:</strong> AI for the Future</p>
+                        <p><strong>Date:</strong> 2024-05-15</p>
+                        <p><strong>Time:</strong> 10:00 AM - 11:30 AM</p>
+                    </li>
+                    <!-- Add more sessions as needed -->
+                </ul>
+            </div>
+
+            <!-- Past Sessions Tab -->
+            <div id="past" class="tab-pane">
+                <h2>Past Sessions</h2>
+                <ul>
+                    <li>
+                        <p><strong>Event Name:</strong> Developer Summit 2023</p>
+                        <p><strong>Session:</strong> Building Scalable Apps</p>
+                        <p><strong>Date:</strong> 2023-08-25</p>
+                        <p><strong>Time:</strong> 1:00 PM - 2:30 PM</p>
+                    </li>
+                    <!-- Add more sessions as needed -->
+                </ul>
+            </div>
+
+            <!-- Session Management Tab -->
+            <div id="management" class="tab-pane">
+                <h2>Session Management</h2>
+                <form>
+                    <label for="session-title">Session Title:</label>
+                    <input type="text" id="session-title" placeholder="Enter session title">
+                    <label for="session-description">Session Description:</label>
+                    <textarea id="session-description" placeholder="Describe your session"></textarea>
+                    <button type="submit">Save Changes</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

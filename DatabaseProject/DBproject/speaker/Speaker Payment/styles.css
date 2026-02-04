@@ -1,0 +1,303 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #440d6b;
+    background-image: url("https://www.transparenttextures.com/patterns/back-pattern.png");
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1, h2 {
+    font-family: 'Helvetica Neue', sans-serif;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+/* Header */
+.payment-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.payment-header h1 {
+    font-size: 36px;
+    color: #000;
+}
+
+.payment-header p {
+    font-size: 18px;
+    color: #000;
+}
+
+/* Sessions Section */
+.sessions-section {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+.sessions-section h2 {
+    font-size: 28px;
+    color: #2e3a59;
+    margin-bottom: 15px;
+}
+
+.sessions-section p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.session-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.session-item {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.session-item:hover {
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.session-item form {
+    display: flex;
+    flex-direction: column;
+}
+
+.session-item strong {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.session-item p {
+    font-size: 14px;
+    color: #888;
+    margin: 5px 0;
+}
+
+.request-payment-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.request-payment-btn:hover {
+    background-color: #4CC9FE;
+}
+
+/* Payment Status Section */
+.payment-status-section {
+    background-color: #fff;
+    padding: 25px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.payment-status-section h2 {
+    font-size: 28px;
+    color: #2e3a59;
+    margin-bottom: 20px;
+}
+
+.payment-info p {
+    font-size: 16px;
+    color: #555;
+    margin: 10px 0;
+}
+
+/* Payment History Section */
+.payment-history {
+    background-color: #fff;
+    padding: 25px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.payment-history h2 {
+    font-size: 28px;
+    color: #2e3a59;
+    margin-bottom: 20px;
+}
+
+.payment-history table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.payment-history table th,
+.payment-history table td {
+    padding: 12px;
+    text-align: left;
+    font-size: 16px;
+    color: #555;
+}
+
+.payment-history table th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+.payment-history table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.payment-history table tr:hover {
+    background-color: #e9f3fe;
+}
+
+/* Expense Reimbursement Section */
+.expense-reimbursement {
+    background-color: #fff;
+    padding: 25px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.expense-reimbursement h2 {
+    font-size: 28px;
+    color: #2e3a59;
+    margin-bottom: 20px;
+}
+
+.expense-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.expense-info p {
+    font-size: 16px;
+    color: #555;
+}
+
+.expense-info button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.expense-info button:hover {
+    background-color: #0056b3;
+}
+
+.expense-reimbursement table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.expense-reimbursement table th,
+.expense-reimbursement table td {
+    padding: 12px;
+    text-align: left;
+    font-size: 16px;
+    color: #555;
+}
+
+.expense-reimbursement table th {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+.expense-reimbursement table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    .sessions-section,
+    .payment-status-section,
+    .payment-history,
+    .expense-reimbursement {
+        padding: 15px;
+    }
+
+    .session-item {
+        padding: 15px;
+    }
+
+    .request-payment-btn {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    .payment-info p,
+    .session-item p,
+    .expense-info p {
+        font-size: 14px;
+    }
+
+    .payment-history table th,
+    .payment-history table td,
+    .expense-reimbursement table th,
+    .expense-reimbursement table td {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .payment-header h1 {
+        font-size: 28px;
+    }
+
+    .payment-header p {
+        font-size: 16px;
+    }
+
+    .payment-info p,
+    .session-item p {
+        font-size: 12px;
+    }
+
+    .request-payment-btn {
+        padding: 8px 12px;
+    }
+}

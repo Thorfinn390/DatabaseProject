@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment History</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Payment History</h1>
+            <p>Here you can view your transaction history, including completed and pending payments.</p>
+        </header>
+
+        <section class="payment-history">
+            <!-- Completed Payment -->
+            <div class="payment-card completed">
+                <div class="payment-header">
+                    <h2>Tech Conference 2024</h2>
+                    <p><strong>Payment Status:</strong> Completed</p>
+                    <p><strong>Date:</strong> May 15, 2024</p>
+                    <p><strong>Amount Paid:</strong> $100</p>
+                </div>
+                <div class="payment-actions">
+                    <button class="btn report-btn">Report Issue</button>
+                    <button class="btn">View Receipt</button>
+                </div>
+            </div>
+
+            <!-- Pending Payment -->
+            <div class="payment-card pending">
+                <div class="payment-header">
+                    <h2>Developer Summit 2024</h2>
+                    <p><strong>Payment Status:</strong> Pending</p>
+                    <p><strong>Date:</strong> June 5, 2024</p>
+                    <p><strong>Amount:</strong> $150</p>
+                </div>
+                <div class="payment-actions">
+                    <button class="btn refund-btn">Request Refund</button>
+                    <button class="btn">View Receipt</button>
+                </div>
+            </div>
+
+            <!-- Another Completed Payment -->
+            <div class="payment-card completed">
+                <div class="payment-header">
+                    <h2>AI Innovation Summit</h2>
+                    <p><strong>Payment Status:</strong> Completed</p>
+                    <p><strong>Date:</strong> July 10, 2024</p>
+                    <p><strong>Amount Paid:</strong> $250</p>
+                </div>
+                <div class="payment-actions">
+                    <button class="btn report-btn">Report Issue</button>
+                    <button class="btn">View Receipt</button>
+                </div>
+            </div>
+
+            <!-- Add more payments as needed -->
+        </section>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
